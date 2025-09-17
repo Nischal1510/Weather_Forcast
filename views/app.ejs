@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Card</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+
+<div class="weather-card">
+    <div class="location">
+        <i class="fas fa-map-marker-alt"></i>
+        <span><%= city %></span>
+        <i class="fas fa-search search-icon"></i>
+    </div>
+
+    <div class="weather-icon">
+        <img src="<%= img %>" alt="weather-img">
+    </div>
+
+    <div class="temperature">
+        <p><%=temperature %><sup>°F</sup></p>
+    </div>
+    <div class="description">
+        <p><%= description.toUpperCase() %></p>
+    </div>
+
+    <div class="details">
+        <div class="humidity">
+            <i class="fas fa-water"></i>
+            <span><%= humidity%>%<br> Humidity</span>
+        </div>
+        <div class="wind">
+            <i class="fas fa-wind"></i>
+            <span><%= havagati %><br> Wind Speed</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
